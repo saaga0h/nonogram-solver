@@ -1,0 +1,7 @@
+[deps]
+KernelAbstractions = "63c12a6b-2dcb-5d25-97dd-a7b8cd5b4ddb"
+AMDGPU = "21141c82-9269-4cea-a861-1b5e1f3f4418"
+CUDA = "052768ef-5323-5cdc-aad6-5b1f119a74c6"
+Statistics = "10745b16-79f5-13e1-64a0-9c6bd145c537"
+Random = "9a3f8284-a2c9-5f02-9a11-645f360bfbd8"
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0acb-776dc99ca991"
